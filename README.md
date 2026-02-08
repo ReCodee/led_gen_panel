@@ -4,15 +4,17 @@ A MERN stack lead generation system with landing page and admin panel.
 
 ## Features
 
-- Public landing page with lead submission form
-- REST API for lead management
-- Admin panel with authentication
-- Filter leads by service type
+- 🌐 Public landing page with business introduction
+- 📝 Lead submission form with client-side validation
+- 🔐 Admin authentication (username: admin, password: admin123)
+- 📊 Admin dashboard to view all leads
+- 🔍 Filter leads by service type
+- 💾 MongoDB database for lead storage
 
 ## Technologies
 
-**Frontend:** React, Vite, React Router  
-**Backend:** Node.js, Express, MongoDB  
+**Frontend:** React, Vite, React Router, Plain CSS  
+**Backend:** Node.js, Express, MongoDB, Mongoose  
 **Deployment:** Vercel (Frontend), Render (Backend)
 
 ## Setup Instructions
@@ -23,6 +25,7 @@ cd backend
 npm install
 npm start
 ```
+Backend runs on http://localhost:5000
 
 ### Frontend
 ```bash
@@ -30,11 +33,31 @@ cd frontend
 npm install
 npm run dev
 ```
+Frontend runs on http://localhost:5173
 
 ## Live URLs
 
-- Frontend: TBD
-- Backend: TBD
+- Frontend: [To be deployed]
+- Backend: [To be deployed]
+
+## Configuration
+
+### Backend (.env)
+```
+MONGODB_URI=your_mongodb_connection_string
+PORT=5000
+FRONTEND_URL=http://localhost:5173
+```
+
+### Frontend (.env)
+```
+VITE_API_URL=http://localhost:5000
+```
+
+## Admin Credentials
+
+- Username: `admin`
+- Password: `admin123`
 
 ## Time Taken
 
