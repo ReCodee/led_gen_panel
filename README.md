@@ -37,8 +37,8 @@ Frontend runs on http://localhost:5173
 
 ## Live URLs
 
-- Frontend: [To be deployed]
-- Backend: [To be deployed]
+- Frontend: temp-host.centralindia.cloudapp.azure.com
+- Backend: temp-host.centralindia.cloudapp.azure.com
 
 ## Configuration
 
