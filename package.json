@@ -1,0 +1,11 @@
+{
+  "name": "lead_gen_panel",
+  "version": "1.0.0",
+  "description": "MERN stack lead generation system",
+  "author": "",
+  "license": "ISC",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
